@@ -6,6 +6,7 @@ Features currently in the latest version:
 - Complete Logic
 
 To be coming soon:
+- In depth YAML options
 - All apartment extras
 - Medal Checks for every level
 - Spinner Checks for every level (with complete logic)
