@@ -1,0 +1,99 @@
+{
+  "Quilty Square": {
+    "starting": true,
+    "connects_to": [
+      "Grass Land",
+      "Hot Land",
+      "Treat Land",
+      "Water Land",
+      "Snow Land",
+      "Space Land",
+      "Dream Land"
+    ],
+    "requires": []
+  },
+  "Grass Land": {
+    "connects_to": [
+      "Quilty Square",
+      "Hot Land",
+      "Treat Land",
+      "Water Land",
+      "Snow Land",
+      "Space Land",
+      "Dream Land"
+    ],
+    "requires": "|Grass Land Key|"
+  },
+  "Hot Land": {
+    "connects_to": [
+      "Grass Land",
+      "Quilty Square",
+      "Treat Land",
+      "Water Land",
+      "Snow Land",
+      "Space Land",
+      "Dream Land"
+    ],
+    "requires": "|Hot Land Key|"
+  },
+  "Treat Land": {
+    "connects_to": [
+      "Grass Land",
+      "Hot Land",
+      "Quilty Square",
+      "Water Land",
+      "Snow Land",
+      "Space Land",
+      "Dream Land"
+    ],
+    "requires": "|Treat Land Key|"
+  },
+  "Water Land": {
+    "connects_to": [
+      "Grass Land",
+      "Hot Land",
+      "Treat Land",
+      "Quilty Square",
+      "Snow Land",
+      "Space Land",
+      "Dream Land"
+    ],
+    "requires": "|Water Land Key|"
+  },
+  "Snow Land": {
+    "connects_to": [
+      "Grass Land",
+      "Hot Land",
+      "Treat Land",
+      "Water Land",
+      "Quilty Square",
+      "Space Land",
+      "Dream Land"
+    ],
+    "requires": "|Snow Land Key|"
+  },
+  "Space Land": {
+    "connects_to": [
+      "Grass Land",
+      "Hot Land",
+      "Treat Land",
+      "Water Land",
+      "Snow Land",
+      "Quilty Square",
+      "Dream Land"
+    ],
+    "requires": "|Space Land Key|"
+  },
+  "Dream Land": {
+    "connects_to": [
+      "Grass Land",
+      "Hot Land",
+      "Treat Land",
+      "Water Land",
+      "Snow Land",
+      "Space Land",
+      "Quilty Square"
+    ],
+    "requires": "|@Main World Keys:ALL|"
+  }
+}

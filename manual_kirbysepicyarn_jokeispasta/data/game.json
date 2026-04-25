@@ -1,0 +1,22 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
+  "game": "Kirby's Epic Yarn",
+  "creator": "JokeIsPasta",
+  "filler_item_name": "Pocket Lint",
+  "starting_items": [
+    {
+      "items": ["Jump"]
+    },
+    {
+      "item_categories": ["Abilities"],
+      "random": 3
+    },
+    {
+      "items":["Grass Land Key", "Hot Land Key", "Treat Land Key", "Water Land Key"],
+      "random": 2
+    },
+    {
+      "random":1
+    }
+  ]
+}

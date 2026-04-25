@@ -1,0 +1,1435 @@
+[
+  {
+    "name": "Patch Castle",
+    "region": "Quilty Square",
+    "category": [
+      "Quilty Square Stages"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Climb| and |Pound| and (|Run| or |Swim|)"
+  },
+  {
+    "name": "Patch Castle T1",
+    "region": "Quilty Square",
+    "category": [
+      "Quilty Square Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:2| and |Climb| and (|Run| or |Swim|)"
+  },
+  {
+    "name": "Patch Castle T2",
+    "region": "Quilty Square",
+    "category": [
+      "Quilty Square Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and (|Climb| or (|Run| and |Float|)) and (|Run| or |Swim|)"
+  },
+  {
+    "name": "Patch Castle T3",
+    "region": "Quilty Square",
+    "category": [
+      "Quilty Square Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Climb| and (|Run| or |Swim|) and |Run|"
+  },
+  {
+    "name": "Fountain Gardens",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Stages"
+    ],
+    "requires": "|Jump| and (|Progressive Whip| or |Run| or |Float|) and |Progressive Whip| and |Tank|"
+  },
+  {
+    "name": "Fountain Gardens T1",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Grass Land Treasure Key|"
+  },
+  {
+    "name": "Fountain Gardens T2",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Treasure"
+    ],
+    "requires": "|Jump| and (|Progressive Whip| or |Run| or |Float|) and (|Progressive Whip:3| or (|Run| and |Float|)) and |Grass Land Treasure Key|"
+  },
+  {
+    "name": "Fountain Gardens T3",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Treasure"
+    ],
+    "requires": "|Jump| and (|Progressive Whip| or |Run| or |Float|) and |Grass Land Treasure Key|"
+  },
+  {
+    "name": "Flower Fields",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Stages"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Swim| and |UFO|"
+  },
+  {
+    "name": "Flower Fields T1",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Treasure"
+    ],
+    "requires": "|Jump| and (|Progressive Whip:3| or (|Run| and |Float|)) and |Grass Land Treasure Key|"
+  },
+  {
+    "name": "Flower Fields T2",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Treasure"
+    ],
+    "requires": "|Jump| and (|Progressive Whip:3| or (|Run| and |Float|)) and |Progressive Whip:3| and |Grass Land Treasure Key|"
+  },
+  {
+    "name": "Flower Fields T3",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Swim| and |UFO| and |Grass Land Treasure Key|"
+  },
+  {
+    "name": "Rainbow Falls",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Stages"
+    ],
+    "requires": "|Jump| and (|Progressive Whip| or (|Run| and |Float|)) and |Penguin|"
+  },
+  {
+    "name": "Rainbow Falls T1",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Grass Land Treasure Key|"
+  },
+  {
+    "name": "Rainbow Falls T2",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Treasure"
+    ],
+    "requires": "|Jump| and (|Progressive Whip| or (|Run| and |Float|)) and |Grass Land Treasure Key|"
+  },
+  {
+    "name": "Rainbow Falls T3",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Treasure"
+    ],
+    "requires": "|Jump| and (|Progressive Whip| or (|Run| and |Float|)) and |Penguin| and |Grass Land Treasure Key|"
+  },
+  {
+    "name": "Big-Bean Vine",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Stages"
+    ],
+    "requires": "|Jump| and (|Progressive Whip:2| or |Pound|)"
+  },
+  {
+    "name": "Big-Bean Vine T1",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Treasure"
+    ],
+    "requires": "|Jump| and |Grass Land Treasure Key|"
+  },
+  {
+    "name": "Big-Bean Vine T2",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Treasure"
+    ],
+    "requires": "|Jump| and |Grass Land Treasure Key|"
+  },
+  {
+    "name": "Big-Bean Vine T3",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Treasure"
+    ],
+    "requires": "|Jump| and (|Progressive Whip:2| or |Pound|) and (|Float| or |Run|) and |Grass Land Treasure Key|"
+  },
+  {
+    "name": "Fangora",
+    "region": "Grass Land",
+    "category": [
+      "Boss Stages"
+    ],
+    "requires": "|Progressive Whip:2|"
+  },
+  {
+    "name": "Mole Hole",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Extras"
+    ],
+    "requires": "|Jump| and |Mole| and |Progressive Whip| and |Grass Land Extras Key|"
+  },
+  {
+    "name": "Mole Hole T1",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Treasure"
+    ],
+    "requires": "|Jump| and |Mole| and |Progressive Whip| and |Grass Land Treasure Key| and |Grass Land Extras Key|"
+  },
+  {
+    "name": "Mole Hole T2",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Treasure"
+    ],
+    "requires": "|Jump| and |Mole| and |Progressive Whip| and |Grass Land Treasure Key| and |Grass Land Extras Key|"
+  },
+  {
+    "name": "Mole Hole T3",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Treasure"
+    ],
+    "requires": "|Jump| and |Mole| and |Progressive Whip| and |Penguin| and |Grass Land Treasure Key| and |Grass Land Extras Key|"
+  },
+  {
+    "name": "Weird Woods",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Extras"
+    ],
+    "requires": "|Jump| and |UFO| and |Progressive Whip| and |Grass Land Extras Key|"
+  },
+  {
+    "name": "Weird Woods T1",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Treasure"
+    ],
+    "requires": "|Jump| and |UFO| and |Progressive Whip| and |Grass Land Extras Key|"
+  },
+  {
+    "name": "Weird Woods T2",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Treasure"
+    ],
+    "requires": "|Jump| and |UFO| and |Progressive Whip| and |Grass Land Extras Key|"
+  },
+  {
+    "name": "Weird Woods T3",
+    "region": "Grass Land",
+    "category": [
+      "Grass Land Treasure"
+    ],
+    "requires": "|Jump| and |UFO| and |Progressive Whip| and |Grass Land Treasure Key| and |Grass Land Extras Key|"
+  },
+  {
+    "name": "Pyramid Sands",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Stages"
+    ],
+    "requires": "|Jump| and |Car|"
+  },
+  {
+    "name": "Pyramid Sands T1",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Hot Land Treasure Key|"
+  },
+  {
+    "name": "Pyramid Sands T2",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Hot Land Treasure Key|"
+  },
+  {
+    "name": "Pyramid Sands T3",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Treasure"
+    ],
+    "requires": "|Jump| and |Car| and |Hot Land Treasure Key|"
+  },
+  {
+    "name": "Lava Landing",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Stages"
+    ],
+    "requires": "|Jump| and |Progressive Whip:2| and |Zip| and |Firetruck|"
+  },
+  {
+    "name": "Lava Landing T1",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:2| and |Hot Land Treasure Key|"
+  },
+  {
+    "name": "Lava Landing T2",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:2| and |Hot Land Treasure Key|"
+  },
+  {
+    "name": "Lava Landing T3",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:2| and |Zip| and |Firetruck| and |Hot Land Treasure Key|"
+  },
+  {
+    "name": "Cool Cave",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Stages"
+    ],
+    "requires": "|Jump| and |Zip| and |Progressive Whip:3| and |Mole|"
+  },
+  {
+    "name": "Cool Cave T1",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Treasure"
+    ],
+    "requires": "|Jump| and |Zip| and |Progressive Whip:3| and |Hot Land Treasure Key|"
+  },
+  {
+    "name": "Cool Cave T2",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Treasure"
+    ],
+    "requires": "|Jump| and |Zip| and |Progressive Whip:3| and |Hot Land Treasure Key|"
+  },
+  {
+    "name": "Cool Cave T3",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Treasure"
+    ],
+    "requires": "|Jump| and |Zip| and |Progressive Whip:3| and |Mole| and |Hot Land Treasure Key|"
+  },
+  {
+    "name": "Dino Dino Jungle",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Stages"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3|"
+  },
+  {
+    "name": "Dino Dino Jungle T1",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Hot Land Treasure Key|"
+  },
+  {
+    "name": "Dino Dino Jungle T2",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Hot Land Treasure Key|"
+  },
+  {
+    "name": "Dino Dino Jungle T3",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Hot Land Treasure Key|"
+  },
+  {
+    "name": "Hot Wings",
+    "region": "Hot Land",
+    "category": [
+      "Boss Stages"
+    ],
+    "requires": "|Progressive Whip:2|"
+  },
+  {
+    "name": "Dusk Dunes",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Extras"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Car| and |Hot Land Extras Key|"
+  },
+  {
+    "name": "Dusk Dunes T1",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Car| and |Hot Land Extras Key| and |Hot Land Treasure Key|"
+  },
+  {
+    "name": "Dusk Dunes T2",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Car| and |Hot Land Extras Key| and |Hot Land Treasure Key|"
+  },
+  {
+    "name": "Dusk Dunes T3",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Car| and |Hot Land Extras Key| and |Hot Land Treasure Key|"
+  },
+  {
+    "name": "Temper Temple",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Extras"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Firetruck| and |Hot Land Extras Key|"
+  },
+  {
+    "name": "Temper Temple T1",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Firetruck| and |Hot Land Extras Key| and |Hot Land Treasure Key|"
+  },
+  {
+    "name": "Temper Temple T2",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Firetruck| and |Hot Land Extras Key| and |Hot Land Treasure Key|"
+  },
+  {
+    "name": "Temper Temple T3",
+    "region": "Hot Land",
+    "category": [
+      "Hot Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Firetruck| and |Hot Land Extras Key| and |Hot Land Treasure Key|"
+  },
+  {
+    "name": "Toy Tracks",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Stages"
+    ],
+    "requires": "|Jump| and |Train| and |Progressive Whip:3| and |Climb|"
+  },
+  {
+    "name": "Toy Tracks T1",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Treasure"
+    ],
+    "requires": "|Jump| and |Treat Land Treasure Key|"
+  },
+  {
+    "name": "Toy Tracks T2",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Treat Land Treasure Key|"
+  },
+  {
+    "name": "Toy Tracks T3",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Treasure"
+    ],
+    "requires": "|Jump| and |Train| and |Progressive Whip:3| and |Climb| and |Treat Land Treasure Key|"
+  },
+  {
+    "name": "Mushroom Run",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Stages"
+    ],
+    "requires": "|Jump| and |Pound| and (|Float| or |Progressive Whip:3|)"
+  },
+  {
+    "name": "Mushroom Run T1",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Treasure"
+    ],
+    "requires": "|Jump| and (|Pound| or |Float|) and |Treat Land Treasure Key|"
+  },
+  {
+    "name": "Mushroom Run T2",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Treasure"
+    ],
+    "requires": "|Jump| and |Pound| and |Treat Land Treasure Key|"
+  },
+  {
+    "name": "Mushroom Run T3",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Treasure"
+    ],
+    "requires": "|Jump| and |Pound| and (|Float| or |Progressive Whip:3|) and |Progressive Whip:2| and |Treat Land Treasure Key|"
+  },
+  {
+    "name": "Sweets Park",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Stages"
+    ],
+    "requires": "|Jump|"
+  },
+  {
+    "name": "Sweets Park T1",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Treasure"
+    ],
+    "requires": "|Jump| and |Treat Land Treasure Key|"
+  },
+  {
+    "name": "Sweets Park T2",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Treasure"
+    ],
+    "requires": "|Jump| and |Mole| and |Treat Land Treasure Key|"
+  },
+  {
+    "name": "Sweets Park T3",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Treasure"
+    ],
+    "requires": "|Jump| and |Treat Land Treasure Key|"
+  },
+  {
+    "name": "Melody Town",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Stages"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Zip|"
+  },
+  {
+    "name": "Melody Town T1",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Treasure"
+    ],
+    "requires": "|Jump| and |Zip| and |Treat Land Treasure Key|"
+  },
+  {
+    "name": "Melody Town T2",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Zip| and |Treat Land Treasure Key|"
+  },
+  {
+    "name": "Melody Town T3",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Zip| and |Treat Land Treasure Key|"
+  },
+  {
+    "name": "Squashini",
+    "region": "Treat Land",
+    "category": [
+      "Boss Stages"
+    ],
+    "requires": "|Progressive Whip:2|"
+  },
+  {
+    "name": "Cocoa Station",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Extras"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Train| and |Treat Land Extras Key|"
+  },
+  {
+    "name": "Cocoa Station T1",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Train| and |Treat Land Extras Key| and |Treat Land Treasure Key|"
+  },
+  {
+    "name": "Cocoa Station T2",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Train| and |Treat Land Extras Key| and |Treat Land Treasure Key|"
+  },
+  {
+    "name": "Cocoa Station T3",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Train| and |Treat Land Extras Key| and |Treat Land Treasure Key|"
+  },
+  {
+    "name": "Dark Manor",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Extras"
+    ],
+    "requires": "|Jump| and |Progressive Whip:2| and |Swim| and |Treat Land Extras Key|"
+  },
+  {
+    "name": "Dark Manor T1",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:2| and |Treat Land Extras Key| and |Climb| and |Treat Land Treasure Key|"
+  },
+  {
+    "name": "Dark Manor T2",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:2| and |Treat Land Extras Key| and |Treat Land Treasure Key|"
+  },
+  {
+    "name": "Dark Manor T3",
+    "region": "Treat Land",
+    "category": [
+      "Treat Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:2| and |Swim| and (|Progressive Whip:3| or |Run|) and |Treat Land Extras Key| and |Treat Land Treasure Key|"
+  },
+  {
+      "name": "Splash Beach",
+    "region": "Water Land",
+    "category": [
+      "Water Land Stages"
+    ],
+    "requires": "|Jump| and |Swim| and |Zip| and |Progressive Whip| and (|Progressive Whip:3| or |Run|)"
+  },
+  {
+    "name": "Splash Beach T1",
+    "region": "Water Land",
+    "category": [
+      "Water Land Treasure"
+    ],
+    "requires": "|Jump| and |Zip| and |Progressive Whip| and |Water Land Treasure Key|"
+  },
+  {
+    "name": "Splash Beach T2",
+    "region": "Water Land",
+    "category": [
+      "Water Land Treasure"
+    ],
+    "requires": "|Jump| and |Swim| and |Zip| and |Progressive Whip| and |Climb| and (|Progressive Whip:3| or |Run|) and |Water Land Treasure Key|"
+  },
+  {
+    "name": "Splash Beach T3",
+    "region": "Water Land",
+    "category": [
+      "Water Land Treasure"
+    ],
+    "requires": "|Jump| and |Swim| and |Zip| and |Progressive Whip| and (|Progressive Whip:3| or |Run|) and |Water Land Treasure Key|"
+  },
+  {
+    "name": "Blub-Blub Ocean",
+    "region": "Water Land",
+    "category": [
+      "Water Land Stages"
+    ],
+    "requires": "|Swim| and |Dolphin|"
+  },
+  {
+    "name": "Blub-Blub Ocean T1",
+    "region": "Water Land",
+    "category": [
+      "Water Land Treasure"
+    ],
+    "requires": "|Swim| and |Progressive Whip:2| and |Jump| and |Water Land Treasure Key|"
+  },
+  {
+    "name": "Blub-Blub Ocean T2",
+    "region": "Water Land",
+    "category": [
+      "Water Land Treasure"
+    ],
+    "requires": "|Swim| and |Dolphin| and |Water Land Treasure Key|"
+  },
+  {
+    "name": "Blub-Blub Ocean T3",
+    "region": "Water Land",
+    "category": [
+      "Water Land Treasure"
+    ],
+    "requires": "|Swim| and |Dolphin| and |Water Land Treasure Key|"
+  },
+  {
+    "name": "Secret Island",
+    "region": "Water Land",
+    "category": [
+      "Water Land Stages"
+    ],
+    "requires": "|Jump| and |Climb|"
+  },
+  {
+    "name": "Secret Island T1",
+    "region": "Water Land",
+    "category": [
+      "Water Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Water Land Treasure Key|"
+  },
+  {
+    "name": "Secret Island T2",
+    "region": "Water Land",
+    "category": [
+      "Water Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:2| and |Climb| and |Water Land Treasure Key|"
+  },
+  {
+    "name": "Secret Island T3",
+    "region": "Water Land",
+    "category": [
+      "Water Land Treasure"
+    ],
+    "requires": "|Jump| and |Climb| and |Water Land Treasure Key|"
+  },
+  {
+    "name": "Deep Dive Deep",
+    "region": "Water Land",
+    "category": [
+      "Water Land Stages"
+    ],
+    "requires": "|Swim| and |Dolphin| and |Progressive Whip|"
+  },
+  {
+    "name": "Deep Dive Deep T1",
+    "region": "Water Land",
+    "category": [
+      "Water Land Treasure"
+    ],
+    "requires": "|Swim| and |Progressive Whip| and |Water Land Treasure Key|"
+  },
+  {
+    "name": "Deep Dive Deep T2",
+    "region": "Water Land",
+    "category": [
+      "Water Land Treasure"
+    ],
+    "requires": "|Swim| and |Dolphin| and |Progressive Whip| and |Water Land Treasure Key|"
+  },
+  {
+    "name": "Deep Dive Deep T3",
+    "region": "Water Land",
+    "category": [
+      "Water Land Treasure"
+    ],
+    "requires": "|Swim| and |Dolphin| and |Progressive Whip| and |Water Land Treasure Key|"
+  },
+  {
+    "name": "Capamari",
+    "region": "Water Land",
+    "category": [
+      "Boss Stages"
+    ],
+    "requires": "|Progressive Whip:2| and |Swim|"
+  },
+  {
+    "name": "Fossil Reef",
+    "region": "Water Land",
+    "category": [
+      "Water Land Extras"
+    ],
+    "requires": "|Jump| and |Swim| and |Progressive Whip| and |Water Land Extras Key|"
+  },
+  {
+    "name": "Fossil Reef T1",
+    "region": "Water Land",
+    "category": [
+      "Water Land Treasure"
+    ],
+    "requires": "|Jump| and |Swim| and |Progressive Whip| and |Water Land Extras Key| and |Water Land Treasure Key|"
+  },
+  {
+    "name": "Fossil Reef T2",
+    "region": "Water Land",
+    "category": [
+      "Water Land Treasure"
+    ],
+    "requires": "|Jump| and |Swim| and |Progressive Whip| and |Water Land Extras Key| and |Water Land Treasure Key|"
+  },
+  {
+    "name": "Fossil Reef T3",
+    "region": "Water Land",
+    "category": [
+      "Water Land Treasure"
+    ],
+    "requires": "|Jump| and |Swim| and |Progressive Whip| and |Water Land Extras Key| and |Water Land Treasure Key|"
+  },
+  {
+    "name": "Boom Boatyard",
+    "region": "Water Land",
+    "category": [
+      "Water Land Extras"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Climb| and |Water Land Extras Key|"
+  },
+  {
+    "name": "Boom Boatyard T1",
+    "region": "Water Land",
+    "category": [
+      "Water Land Treasure"
+    ],
+    "requires": "|Jump| and (|Climb| and |Swim|) and |Water Land Extras Key| and |Water Land Treasure Key|"
+  },
+  {
+    "name": "Boom Boatyard T2",
+    "region": "Water Land",
+    "category": [
+      "Water Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Climb| and |Water Land Extras Key| and |Water Land Treasure Key|"
+  },
+  {
+    "name": "Boom Boatyard T3",
+    "region": "Water Land",
+    "category": [
+      "Water Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Climb| and |Water Land Extras Key| and |Water Land Treasure Key|"
+  },
+  {
+      "name": "Snowy Fields",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Stages"
+    ],
+    "requires": "|Jump| and |Pound|"
+  },
+  {
+    "name": "Snowy Fields T1",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Treasure"
+    ],
+    "requires": "|Jump| and (|Progressive Whip:3| or |Run|) and |Snow Land Treasure Key|"
+  },
+  {
+    "name": "Snowy Fields T2",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Treasure"
+    ],
+    "requires": "|Jump| and |Pound| and |Snow Land Treasure Key|"
+  },
+  {
+    "name": "Snowy Fields T3",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Treasure"
+    ],
+    "requires": "|Jump| and |Pound| and |Snow Land Treasure Key|"
+  },
+  {
+    "name": "Cozy Cabin",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Stages"
+    ],
+    "requires": "|Jump| and |Climb| and |Float| and |Progressive Whip:2|"
+  },
+  {
+    "name": "Cozy Cabin T1",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Treasure"
+    ],
+    "requires": "|Jump| and |Climb| and |Float| and |Progressive Whip:2| and |Snow Land Treasure Key|"
+  },
+  {
+    "name": "Cozy Cabin T2",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Treasure"
+    ],
+    "requires": "|Jump| and |Climb| and |Float| and |Progressive Whip:2| and |Snow Land Treasure Key|"
+  },
+  {
+    "name": "Cozy Cabin T3",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Treasure"
+    ],
+    "requires": "|Jump| and |Climb| and |Float| and |Progressive Whip:2| and |Snow Land Treasure Key|"
+  },
+  {
+    "name": "Mt. Slide",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Stages"
+    ],
+    "requires": "|Jump| and |Penguin|"
+  },
+  {
+    "name": "Mt. Slide T1",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Treasure"
+    ],
+    "requires": "|Jump| and |Penguin| and |Snow Land Treasure Key|"
+  },
+  {
+    "name": "Mt. Slide T2",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Treasure"
+    ],
+    "requires": "|Jump| and |Penguin| and |Snow Land Treasure Key|"
+  },
+  {
+    "name": "Mt. Slide T3",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Treasure"
+    ],
+    "requires": "|Jump| and |Penguin| and |Snow Land Treasure Key|"
+  },
+  {
+    "name": "Frosty Wheel",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Stages"
+    ],
+    "requires": "|Jump| and (|Swim| or |Run|) and |Run|"
+  },
+  {
+    "name": "Frosty Wheel T1",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Treasure"
+    ],
+    "requires": "|Jump| and |Run| and |Snow Land Treasure Key|"
+  },
+  {
+    "name": "Frosty Wheel T2",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Treasure"
+    ],
+    "requires": "|Jump| and (|Swim| or |Run|) and |Snow Land Treasure Key|"
+  },
+  {
+    "name": "Frosty Wheel T3",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Treasure"
+    ],
+    "requires": "|Jump| and (|Swim| or |Run|) and |Progressive Whip:2| and |Snow Land Treasure Key|"
+  },
+  {
+    "name": "King Dedede",
+    "region": "Snow Land",
+    "category": [
+      "Boss Stages"
+    ],
+    "requires": "|Progressive Whip:2| and |Jump|"
+  },
+  {
+    "name": "Evergreen Lift",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Extras"
+    ],
+    "requires": "|Progressive Whip:3| and |Jump| and |Snow Land Extras Key|"
+  },
+  {
+    "name": "Evergreen Lift T1",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Treasure"
+    ],
+    "requires": "|Progressive Whip:3| and |Snow Land Extras Key| and |Snow Land Treasure Key|"
+  },
+  {
+    "name": "Evergreen Lift T2",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Treasure"
+    ],
+    "requires": "|Progressive Whip:3| and |Snow Land Extras Key| and |Snow Land Treasure Key|"
+  },
+  {
+    "name": "Evergreen Lift T3",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Treasure"
+    ],
+    "requires": "|Progressive Whip:3| and |Snow Land Extras Key| and |Snow Land Treasure Key|"
+  },
+  {
+    "name": "Frigid Fjords",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Extras"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Car| and |Snow Land Extras Key|"
+  },
+  {
+    "name": "Frigid Fjords T1",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Car| and |Snow Land Extras Key| and |Snow Land Treasure Key|"
+  },
+  {
+    "name": "Frigid Fjords T2",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Car| and |Snow Land Extras Key| and |Snow Land Treasure Key|"
+  },
+  {
+    "name": "Frigid Fjords T3",
+    "region": "Snow Land",
+    "category": [
+      "Snow Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Car| and |Snow Land Extras Key| and |Snow Land Treasure Key|"
+  },
+  {
+      "name": "Future City",
+    "region": "Space Land",
+    "category": [
+      "Space Land Stages"
+    ],
+    "requires": "|Jump| and |Progressive Whip:2| and |UFO|"
+  },
+  {
+    "name": "Future City T1",
+    "region": "Space Land",
+    "category": [
+      "Space Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:2| and |Space Land Treasure Key|"
+  },
+  {
+    "name": "Future City T2",
+    "region": "Space Land",
+    "category": [
+      "Space Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:2| and |UFO| and |Zip| and |Space Land Treasure Key|"
+  },
+  {
+    "name": "Future City T3",
+    "region": "Space Land",
+    "category": [
+      "Space Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:2| and |UFO| and |Climb| and |Space Land Treasure Key|"
+  },
+  {
+    "name": "Tube Town",
+    "region": "Space Land",
+    "category": [
+      "Space Land Stages"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Zip|"
+  },
+  {
+    "name": "Tube Town T1",
+    "region": "Space Land",
+    "category": [
+      "Space Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:2| and |Zip| and |Space Land Treasure Key|"
+  },
+  {
+    "name": "Tube Town T2",
+    "region": "Space Land",
+    "category": [
+      "Space Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Zip| and |Space Land Treasure Key|"
+  },
+  {
+    "name": "Tube Town T3",
+    "region": "Space Land",
+    "category": [
+      "Space Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Zip| and |Space Land Treasure Key|"
+  },
+  {
+    "name": "Mysterious UFO",
+    "region": "Space Land",
+    "category": [
+      "Space Land Stages"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Pound|"
+  },
+  {
+    "name": "Mysterious UFO T1",
+    "region": "Space Land",
+    "category": [
+      "Space Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Pound| and |Space Land Treasure Key|"
+  },
+  {
+    "name": "Mysterious UFO T2",
+    "region": "Space Land",
+    "category": [
+      "Space Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Pound| and |Space Land Treasure Key|"
+  },
+  {
+    "name": "Mysterious UFO T3",
+    "region": "Space Land",
+    "category": [
+      "Space Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Pound| and |Space Land Treasure Key|"
+  },
+  {
+    "name": "Stellar Way",
+    "region": "Space Land",
+    "category": [
+      "Space Land Stages"
+    ],
+    "requires": "|Jump| and (|Progressive Whip:3| or |Run|) and |Rocket|"
+  },
+  {
+    "name": "Stellar Way T1",
+    "region": "Space Land",
+    "category": [
+      "Space Land Treasure"
+    ],
+    "requires": "|Jump| and (|Progressive Whip:3| or |Run|) and |Space Land Treasure Key|"
+  },
+  {
+    "name": "Stellar Way T2",
+    "region": "Space Land",
+    "category": [
+      "Space Land Treasure"
+    ],
+    "requires": "|Jump| and (|Progressive Whip:3| or (|Run| and |Float|)) and |Space Land Treasure Key|"
+  },
+  {
+    "name": "Stellar Way T3",
+    "region": "Space Land",
+    "category": [
+      "Space Land Treasure"
+    ],
+    "requires": "|Jump| and (|Progressive Whip:3| or |Run|) and |Space Land Treasure Key|"
+  },
+  {
+    "name": "Meta Knight",
+    "region": "Space Land",
+    "category": [
+      "Boss Stages"
+    ],
+    "requires": "|Progressive Whip:2|"
+  },
+  {
+    "name": "Moon Base",
+    "region": "Space Land",
+    "category": [
+      "Space Land Extras"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Tank| and |Space Land Extras Key|"
+  },
+  {
+    "name": "Moon Base T1",
+    "region": "Space Land",
+    "category": [
+      "Space Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Tank| and |Space Land Extras Key| and |Space Land Treasure Key|"
+  },
+  {
+    "name": "Moon Base T2",
+    "region": "Space Land",
+    "category": [
+      "Space Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Tank| and |Space Land Extras Key| and |Space Land Treasure Key|"
+  },
+  {
+    "name": "Moon Base T3",
+    "region": "Space Land",
+    "category": [
+      "Space Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Tank| and |Space Land Extras Key| and |Space Land Treasure Key|"
+  },
+  {
+    "name": "Outer Rings",
+    "region": "Space Land",
+    "category": [
+      "Space Land Extras"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Rocket| and |Space Land Extras Key|"
+  },
+  {
+    "name": "Outer Rings T1",
+    "region": "Space Land",
+    "category": [
+      "Space Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Rocket| and |Space Land Extras Key| and |Space Land Treasure Key|"
+  },
+  {
+    "name": "Outer Rings T2",
+    "region": "Space Land",
+    "category": [
+      "Space Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Rocket| and |Space Land Extras Key| and |Space Land Treasure Key|"
+  },
+  {
+    "name": "Outer Rings T3",
+    "region": "Space Land",
+    "category": [
+      "Space Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Rocket| and |Space Land Extras Key| and |Space Land Treasure Key|"
+  },
+  {
+      "name": "Whispy's Forest",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Stages"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Tank|"
+  },
+  {
+    "name": "Whispy's Forest T1",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:2| and |Dream Land Treasure Key|"
+  },
+  {
+    "name": "Whispy's Forest T2",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Dream Land Treasure Key|"
+  },
+  {
+    "name": "Whispy's Forest T3",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Climb| and |Dream Land Treasure Key|"
+  },
+  {
+    "name": "Tempest Towers",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Stages"
+    ],
+    "requires": "|Jump| and |Float| and |Climb| and |Progressive Whip:2|"
+  },
+  {
+    "name": "Tempest Towers T1",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Treasure"
+    ],
+    "requires": "|Jump| and |Float| and |Progressive Whip:2| and |Dream Land Treasure Key|"
+  },
+  {
+    "name": "Tempest Towers T2",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Treasure"
+    ],
+    "requires": "|Jump| and |Float| and |Climb| and |Progressive Whip:2| and |Dream Land Treasure Key|"
+  },
+  {
+    "name": "Tempest Towers T3",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Treasure"
+    ],
+    "requires": "|Jump| and |Float| and |Climb| and |Progressive Whip:2| and |Dream Land Treasure Key|"
+  },
+  {
+    "name": "Cloud Palace",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Stages"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3|"
+  },
+  {
+    "name": "Cloud Palace T1",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Pound| and |Dream Land Treasure Key|"
+  },
+  {
+    "name": "Cloud Palace T2",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Dream Land Treasure Key|"
+  },
+  {
+    "name": "Cloud Palace T3",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Cloud Ship| and |Dream Land Treasure Key|"
+  },
+  {
+    "name": "Castle Dedede",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Stages"
+    ],
+    "requires": "|Jump| and |Progressive Whip:3| and |Climb|"
+  },
+  {
+    "name": "Castle Dedede T1",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Treasure"
+    ],
+    "requires": "|Jump| and |Climb| and |Progressive Whip| and |Dream Land Treasure Key|"
+  },
+  {
+    "name": "Castle Dedede T2",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Treasure"
+    ],
+    "requires": "|Jump| and |Climb| and |Progressive Whip| and |Dream Land Treasure Key|"
+  },
+  {
+    "name": "Castle Dedede T3",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Treasure"
+    ],
+    "requires": "|Jump| and |Climb| and |Progressive Whip:2| and |Dream Land Treasure Key|"
+  },
+  {
+    "name": "Yin-Yarn",
+    "region": "Dream Land",
+    "victory": true,
+    "category": [
+      "Boss Stages"
+    ],
+    "requires": "|Jump| and |Progressive Whip:2| and |Swim| and |Tank|"
+  },
+  {
+    "name": "Battleship Halberd",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Extras"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Cloud Ship| and |Dream Land Extras Key|"
+  },
+  {
+    "name": "Battleship Halberd T1",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Cloud Ship| and |Dream Land Extras Key| and |Dream Land Treasure Key|"
+  },
+  {
+    "name": "Battleship Halberd T2",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Cloud Ship| and |Dream Land Extras Key| and |Dream Land Treasure Key|"
+  },
+  {
+    "name": "Battleship Halberd T3",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Cloud Ship| and |Dream Land Extras Key| and |Dream Land Treasure Key|"
+  },
+  {
+    "name": "Meta-Melon Isle",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Extras"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Swim| and |@Morphs:All| and |Dream Land Extras Key|"
+  },
+  {
+    "name": "Meta-Melon Isle T1",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Swim| and |@Abilities:All| and |Dream Land Extras Key| and |Dream Land Treasure Key|"
+  },
+  {
+    "name": "Meta-Melon Isle T2",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Swim| and |@Abilities:All| and |Dream Land Extras Key| and |Dream Land Treasure Key|"
+  },
+  {
+    "name": "Meta-Melon Isle T3",
+    "region": "Dream Land",
+    "category": [
+      "Dream Land Treasure"
+    ],
+    "requires": "|Jump| and |Progressive Whip| and |Swim| and |@Abilities:All| and |Dream Land Extras Key| and |Dream Land Treasure Key|"
+  }
+]

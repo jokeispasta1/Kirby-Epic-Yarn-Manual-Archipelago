@@ -1,0 +1,341 @@
+[
+  {
+    "count": 1,
+    "name": "Grass Land Key",
+    "early": true,
+    "category": [
+      "Main World Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Hot Land Key",
+    "early": true,
+    "category": [
+      "Main World Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Treat Land Key",
+    "category": [
+      "Main World Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Water Land Key",
+    "category": [
+      "Main World Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Snow Land Key",
+    "category": [
+      "Main World Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Space Land Key",
+    "category": [
+      "Main World Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Dream Land Key",
+    "category": [
+      "Main World Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Jump",
+    "useful": true,
+    "early": true,
+    "category": [
+      "Abilities"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Run",
+    "useful": true,
+    "category": [
+      "Abilities"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Float",
+    "useful": true,
+    "category": [
+      "Abilities"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Pound",
+    "category": [
+      "Abilities"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Zip",
+    "category": [
+      "Abilities"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Swim",
+    "category": [
+      "Abilities"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Climb",
+    "category": [
+      "Abilities"
+    ],
+    "progression": true
+  },
+  {
+    "count": 3,
+    "name": "Progressive Whip",
+    "category": [
+      "Abilities"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Grass Land Treasure Key",
+    "category": [
+      "Treasure Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Hot Land Treasure Key",
+    "category": [
+      "Treasure Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Treat Land Treasure Key",
+    "category": [
+      "Treasure Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Water Land Treasure Key",
+    "category": [
+      "Treasure Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Snow Land Treasure Key",
+    "category": [
+      "Treasure Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Space Land Treasure Key",
+    "category": [
+      "Treasure Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Dream Land Treasure Key",
+    "category": [
+      "Treasure Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Grass Land Extras Key",
+    "category": [
+      "Extras Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Hot Land Extras Key",
+    "category": [
+      "Extras Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Treat Land Extras Key",
+    "category": [
+      "Extras Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Water Land Extras Key",
+    "category": [
+      "Extras Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Snow Land Extras Key",
+    "category": [
+      "Extras Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Space Land Extras Key",
+    "category": [
+      "Extras Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Dream Land Extras Key",
+    "category": [
+      "Extras Keys"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Tank",
+    "category": [
+      "Morphs"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Penguin",
+    "category": [
+      "Morphs"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "UFO",
+    "category": [
+      "Morphs"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Car",
+    "category": [
+      "Morphs"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Firetruck",
+    "category": [
+      "Morphs"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Mole",
+    "category": [
+      "Morphs"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Train",
+    "category": [
+      "Morphs"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Dolphin",
+    "category": [
+      "Morphs"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Rocket",
+    "category": [
+      "Morphs"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Cloud Ship",
+    "category": [
+      "Morphs"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Apartment Key",
+    "progression": true
+  },
+  {
+    "count": 10,
+    "name": "Start Over Trap",
+    "category": [
+      "Traps"
+    ],
+    "trap": true
+  },
+  {
+    "count": 10,
+    "name": "Damage Trap",
+    "category": [
+      "Traps"
+    ],
+    "trap": true
+  }
+]
